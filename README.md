@@ -188,22 +188,7 @@ Independent security research, technical experiments and personal projects can b
 </div>
 
 <hr>
-<hr>
 
-#### Engineering methodology
-
-**Analyze → Reproduce → Engineer → Assess impact → Remediate → Evidence & retest**
-
-| Phase | What I deliver |
-|---|---|
-| **Analyze** | Requirement mapped to CIS/NIST controls or an EDR/MDM policy gap |
-| **Reproduce** | Vulnerability or misconfiguration reproduced in a lab, never first in production |
-| **Engineer** | Auditable control: Ansible playbook, Intune profile or CrowdStrike prevention policy |
-| **Assess impact** | Blast radius checked before rollout: services, endpoints, exceptions |
-| **Remediate** | Staged rollout with rollback path, in pilot groups first |
-| **Evidence & retest** | Before/after output ready for audit and pentest retest |
-
-<hr>
 <div align="center">
   <strong>Understand the system. Engineer the control.</strong>
   <br>
