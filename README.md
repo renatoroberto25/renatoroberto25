@@ -146,32 +146,16 @@ Independent security research, technical experiments and personal projects can b
 
 #### Engineering methodology
 
-My work follows a practical security engineering lifecycle:
+**Analyze → Reproduce → Engineer → Assess impact → Remediate → Evidence & retest**
 
-```text
-Requirement
-    |
-    v
-Technical Analysis
-    |
-    v
-Laboratory Reproduction
-    |
-    v
-Control & Audit Engineering
-    |
-    v
-Operational Impact Assessment
-    |
-    v
-Controlled Remediation
-    |
-    v
-Validation, Evidence & Retest
-    |
-    v
-Continuous Governance
-```
+| Phase | What I deliver |
+|---|---|
+| **Analyze** | Requirement mapped to CIS/NIST controls or an EDR/MDM policy gap |
+| **Reproduce** | Vulnerability or misconfiguration reproduced in a lab, never first in production |
+| **Engineer** | Auditable control: Ansible playbook, Intune profile or CrowdStrike prevention policy |
+| **Assess impact** | Blast radius checked before rollout: services, endpoints, exceptions |
+| **Remediate** | Staged rollout with rollback path, in pilot groups first |
+| **Evidence & retest** | Before/after output ready for audit and pentest retest |
 
 <hr>
 
