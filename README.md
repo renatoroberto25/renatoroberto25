@@ -3,9 +3,9 @@ Glad to meet you! </h2>
 
 ### whoami
 Hello, I'm Renato Roberto Da Silva Porfirio.  
-Linux Security Engineer focused on **hardening Linux that becomes control, evidence and retest** — not blind checklists, also researcher, patch manager, and vulnerability hunter.
+Senior Endpoint Security Engineer and Linux Security Engineer. I run **endpoint protection at scale** (CrowdStrike, Trend Micro, Intune) and focus on **hardening Linux that becomes control, evidence and retest** — not blind checklists. Also researcher, patch manager, and vulnerability hunter.
 
-I work with infrastructure and information security, transforming **CIS/NIST baselines** into **auditable Ansible playbooks**, reproducing vulnerabilities in lab environments, applying safe remediation and delivering technical evidence ready for audit and pentest retest.
+For the past 2 years I've held the senior endpoint security engineer role — first as a consultant, now as a full-time employee. On the Linux side, I transform **CIS/NIST baselines** into **auditable Ansible playbooks**, reproduce vulnerabilities in lab environments, apply safe remediation and deliver technical evidence ready for audit and pentest retest.
 
 You’ll usually find my work under the <a href='https://diamond-sec.vercel.app/'>**DiamondSec**</a>.
 
@@ -13,10 +13,21 @@ You’ll usually find my work under the <a href='https://diamond-sec.vercel.app/
 
 #### What I work with:
 <div align='center'>
+  <img src='https://img.shields.io/badge/Endpoint-Security-0b5fff?style=for-the-badge' />
   <img src='https://img.shields.io/badge/Linux-Security-000000?style=for-the-badge&logo=linux&logoColor=white' />
   <img src='https://img.shields.io/badge/Hardening-CIS%20%7C%20NIST-1f3e6d?style=for-the-badge' />
   <img src='https://img.shields.io/badge/Ansible-Automation-ee0000?style=for-the-badge&logo=ansible&logoColor=white' />
   <img src='https://img.shields.io/badge/Compliance-With%20Evidence-2e7d32?style=for-the-badge' />
+</div>
+
+<hr>
+
+#### Endpoint security:
+<div align='center'>
+  <img src='https://img.shields.io/badge/CrowdStrike-Falcon-E01F3D?style=for-the-badge&logo=crowdstrike&logoColor=white' />
+  <img src='https://img.shields.io/badge/Trend_Micro-D71921?style=for-the-badge&logo=trendmicro&logoColor=white' />
+  <img src='https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white' />
+  <img src='https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white' />
 </div>
 
 <hr>
@@ -101,7 +112,6 @@ You’ll usually find my work under the <a href='https://diamond-sec.vercel.app/
   </a>
 </div>
 
-
 <hr>
 
 #### Want to connect?
@@ -122,4 +132,3 @@ You’ll usually find my work under the <a href='https://diamond-sec.vercel.app/
     width="560"
   />
 </div>
-
